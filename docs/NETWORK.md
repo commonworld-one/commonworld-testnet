@@ -101,7 +101,7 @@ Use the public HTTPS JSON-RPC URL above. A read-only identity check can be made 
 
 Expected chain ID at the snapshot date: `0xa98b9f`.
 
-For a wallet, add a custom EVM network with the RPC URL and Chain ID above. The native currency symbol is tCWN. Obtain test tokens only from a faucet or distribution explicitly documented by its operator; this repository does not publish private keys or promise a faucet.
+For a wallet, add a custom EVM network with the RPC URL and Chain ID above. The native currency symbol is tCWN. Obtain test tokens only from a faucet or distribution explicitly documented by its operator; this repository does not publish private keys or promise a faucet. The network can also be added automatically from [Chainlist](https://chainlist.org/chain/11111327).
 
 ## Limits and availability
 
