@@ -57,6 +57,7 @@ Last documented network-parameter snapshot: **21 November 2026** (read-only publ
 | Genesis | `0x7e47d2c1bfe09cba38a0315aa8ee6fa6ccb26338371035abf6f2768144aa0756` |
 | Public JSON-RPC | [rpc-testnet.commonworld.one](https://rpc-testnet.commonworld.one) |
 | Explorer | [explorer-testnet.commonworld.one](https://explorer-testnet.commonworld.one/) |
+| Chainlist | [chainlist.org/chain/11111327](https://chainlist.org/chain/11111327) |
 
 The full execution specification, with the source and verification method for each value, is documented in [Network](docs/NETWORK.md#execution-specification). Current endpoint behavior, support, and limitations are documented there as well. Do not assume WebSocket availability: the saved configuration showed an internal WS listener, but a public subscription test was not confirmed in the records used for this repository.
 
