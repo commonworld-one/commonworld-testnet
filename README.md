@@ -12,6 +12,7 @@
   <a href="https://explorer-testnet.commonworld.one/"><img alt="explorer-testnet: online" src="https://img.shields.io/website?url=https%3A%2F%2Fexplorer-testnet.commonworld.one%2F&label=explorer-testnet&up_message=online"></a>
   <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/github/license/commonworld-one/commonworld-testnet?label=license"></a>
   <a href="docs/NETWORK.md"><img alt="chain: 11111327" src="https://img.shields.io/badge/chain-11111327-blue"></a>
+  <a href="https://explorer-testnet.commonworld.one/"><img alt="block" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcommonworld.one%2Fv1%2Ftestnet%2Fblock&query=%24.block&label=block&color=blue&cacheSeconds=60"></a>
 </p>
 
 <p align="center">
